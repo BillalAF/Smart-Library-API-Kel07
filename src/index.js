@@ -14,6 +14,7 @@ app.use(express.json());
 // Grouping Routes
 app.use('/api/books', bookRoutes);
 app.use('/api/loans', loanRoutes);
+app.use('/api/loans/top-borrowers', loanRoutes)
 app.use('/api/members', memberRoutes);
 app.use('/api/authors', authorRoutes);
 app.use('/api/categories', categoryRoutes);
